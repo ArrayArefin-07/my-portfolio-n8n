@@ -7,6 +7,10 @@ const nextConfig: NextConfig = {
         protocol: 'https',
         hostname: 'cdn.sanity.io',
       },
+      {
+        protocol: 'https',
+        hostname: 'images.unsplash.com', // 3D Carousel এর ডামি ইমেজের জন্য
+      },
     ],
   },
 };
