@@ -1,4 +1,4 @@
-import { defineField, defineType } from 'sanity'
+import {defineField, defineType} from 'sanity'
 
 export default defineType({
   name: 'project',
@@ -27,13 +27,13 @@ export default defineType({
         {name: 'timeSaved', type: 'string', title: 'Time Saved (Per Week)'},
         {name: 'moneySaved', type: 'string', title: 'Cost Reduced'},
         {name: 'efficiency', type: 'number', title: 'Efficiency Increase (%)'},
-      ]
+      ],
     }),
     defineField({
       name: 'mainImage',
       title: 'Cover Image',
       type: 'image',
-      options: { hotspot: true },
+      options: {hotspot: true},
     }),
     defineField({
       name: 'workflowImage',
@@ -48,8 +48,8 @@ export default defineType({
     defineField({
       name: 'description',
       title: 'Project Details',
-      type: 'array', 
-      of: [{type: 'block'}], 
+      type: 'array',
+      of: [{type: 'block'}],
     }),
     defineField({
       name: 'techStack',
@@ -61,6 +61,14 @@ export default defineType({
       name: 'projectLink',
       title: 'Live Project / Github Link',
       type: 'url',
+    }),
+    
+    defineField({
+      name: 'isFeatured',
+      title: 'Feature in Carousel?',
+      type: 'boolean',
+      description: 'Toggle this ON to show this project in the Home Page 3D Carousel.',
+      initialValue: false,
     }),
   ],
 })
